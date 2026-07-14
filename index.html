@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#b83f19" />
+    <title>Peregrinos Cheios de Fome | Shawarma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Peregrinos Cheios de Fome">
+        <span class="brand-mark">✦</span><span>Peregrinos<br /><b>Cheios de Fome</b></span>
+      </a>
+      <a class="bag" href="#pedido" aria-label="Ver pedido"><span>Pedido</span><b id="cart-count">0</b></a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">SHAWARMA ARTESANAL</p>
+          <h1>Uma pausa saborosa na sua jornada.</h1>
+          <p class="intro">Shawarmas feitos na hora, generosos no recheio e cheios de sabor. Escolha seus favoritos e peça sem sair do cardápio.</p>
+          <a class="button" href="#cardapio">Ver cardápio <span>↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div><div class="stars">✦ &nbsp;·&nbsp; ✦</div>
+          <div class="shawarma-illustration"><span class="filling">✦</span><span class="wrap"></span></div>
+          <p>feito para matar<br />a fome do caminho</p>
+        </div>
+      </section>
+
+      <section class="trust">
+        <span>🌯 Feito na hora</span><span>♨️ Ingredientes frescos</span><span>🛵 Retire ou receba</span>
+      </section>
+
+      <section class="menu-wrap" id="cardapio">
+        <div class="section-heading"><div><p class="eyebrow">ESCOLHA SEU SABOR</p><h2>Cardápio</h2></div><p>Toque em “adicionar” para montar seu pedido.</p></div>
+        <div class="filters" role="tablist">
+          <button class="active" data-filter="todos">Todos</button><button data-filter="shawarmas">Shawarmas</button><button data-filter="combos">Combos</button><button data-filter="acompanhamentos">Acompanhamentos</button><button data-filter="bebidas">Bebidas</button>
+        </div>
+        <div class="menu-grid" id="menu-grid"></div>
+      </section>
+
+      <section class="about"><div><p class="eyebrow">DA NOSSA COZINHA</p><h2>Para quem não abre mão de comer bem.</h2></div><p>Receitas inspiradas no Oriente Médio, preparadas com carinho para transformar qualquer fome em uma boa história.</p></section>
+    </main>
+
+    <aside class="order" id="pedido" aria-label="Seu pedido">
+      <div class="order-head"><div><p class="eyebrow">SEU PEDIDO</p><h2>Está com fome?</h2></div><button class="close-order" aria-label="Fechar pedido">×</button></div>
+      <div id="cart-items" class="cart-items"><p class="empty">Seu pedido está vazio.<br />Que tal começar por um shawarma?</p></div>
+      <div class="order-bottom"><div class="total"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div><button class="checkout" id="checkout" disabled>Finalizar pedido <span>→</span></button><small>Protótipo de demonstração · pedido não será enviado.</small></div>
+    </aside>
+    <div class="overlay"></div>
+    <button class="floating-cart" aria-label="Abrir pedido">🛍️ <b id="floating-count">0</b></button>
+    <script src="script.js"></script>
+  </body>
+</html>
